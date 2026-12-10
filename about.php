@@ -1,143 +1,153 @@
-<?php 
-ini_set('session.cache_limiter','public');
+
+<?php
+ini_set('session.cache_limiter', 'public');
 session_cache_limiter(false);
 session_start();
-include("config.php");								
+
+include("config.php");
 ?>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-<!-- Required meta tags -->
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<!-- Meta Tags -->
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="Real Estate PHP">
-<meta name="keywords" content="">
-<meta name="author" content="Unicoder">
-<link rel="shortcut icon" href="images/favicon.ico">
+    <meta name="description" content="Discover trusted real estate solutions for buying, selling and investing in properties.">
+    <meta name="keywords" content="Real Estate, Properties, Buy Property, Sell Property, Property Investment">
+    <meta name="author" content="Real Estate">
 
-<!-- Fonts -->
-<link href="https://fonts.googleapis.com/css?family=Muli:400,400i,500,600,700&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Comfortaa:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="images/favicon.ico">
 
-<!-- Css Link -->
-<!-- FOR MORE PROJECTS visit: codeastro.com -->
-<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
-<link rel="stylesheet" type="text/css" href="css/bootstrap-slider.css">
-<link rel="stylesheet" type="text/css" href="css/jquery-ui.css">
-<link rel="stylesheet" type="text/css" href="css/layerslider.css">
-<link rel="stylesheet" type="text/css" href="css/color.css" id="color-change">
-<link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css">
-<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css">
-<link rel="stylesheet" type="text/css" href="fonts/flaticon/flaticon.css">
-<link rel="stylesheet" type="text/css" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,500,600,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Comfortaa:400,700" rel="stylesheet">
 
-<!-- Title -->
-<title>Real Estate PHP</title>
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-slider.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/layerslider.css">
+    <link rel="stylesheet" href="css/color.css" id="color-change">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="fonts/flaticon/flaticon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>About Us | Real Estate</title>
 </head>
+
 <body>
 
-<!--	Page Loader -->
-<!-- <div class="page-loader position-fixed z-index-9999 w-100 bg-white vh-100">
-	<div class="d-flex justify-content-center y-middle position-relative">
-	  <div class="spinner-border" role="status">
-		<span class="sr-only">Loading...</span>
-	  </div>
-	</div>
-</div> -->
-<!-- FOR MORE PROJECTS visit: codeastro.com -->
 <div id="page-wrapper">
-    <div class="row"> 
-        <!--	Header start  -->
-		<?php include("include/header.php");?>
-        <!--	Header end  -->
-        
-        <!--	Banner   --->
-        <!-- <div class="banner-full-row page-banner" style="background-image:url('images/breadcromb.jpg');">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6">
-                        <h2 class="page-name float-left text-white text-uppercase mt-1 mb-0"><b>About US</b></h2>
-                    </div>
-                    <div class="col-md-6">
-                        <nav aria-label="breadcrumb" class="float-left float-md-right">
-                            <ol class="breadcrumb bg-transparent m-0 p-0">
-                                <li class="breadcrumb-item text-white"><a href="#">Home</a></li>
-                                <li class="breadcrumb-item active">About Us</li>
-                            </ol>
-                        </nav>
-                    </div>
-                </div>
-            </div>
-        </div> -->
-         <!--	Banner   --->
-		 <!-- FOR MORE PROJECTS visit: codeastro.com -->
-        <!--	About Our Company -->
+    <div class="row">
+
+        <!-- Header -->
+        <?php include("include/header.php"); ?>
+
+        <!-- About Us Section -->
         <div class="full-row">
             <div class="container">
-                
-				
-				<?php 
-					
-					$query=mysqli_query($con,"SELECT * FROM about");
-					while($row=mysqli_fetch_array($query))
-					{
-				?>
-				<div class="row">
-                    <div class="col-md-12 col-lg-12">
-                        <h3 class="double-down-line-left text-secondary position-relative pb-4 mb-4"><?php echo $row['1'];?></h3>
+
+                <?php
+                $query = mysqli_query($con, "SELECT * FROM about");
+
+                while ($row = mysqli_fetch_array($query)) {
+                ?>
+
+                <!-- Section Heading -->
+                <div class="row">
+                    <div class="col-md-12">
+                        <h3 class="double-down-line-left text-secondary position-relative pb-4 mb-4">
+                            <?php echo htmlspecialchars($row['1']); ?>
+                        </h3>
                     </div>
                 </div>
-                <div class="row about-company">
+
+                <!-- About Content -->
+                <div class="row about-company align-items-center">
+
                     <div class="col-md-12 col-lg-7">
                         <div class="about-content">
-                            <?php echo $row['2'];?>
+
+                            <h4 class="mb-3">
+                                Discover a Better Way to Find Your Property
+                            </h4>
+
+                            <p>
+                                At <strong>Real Estate</strong>, we are committed to making
+                                your property journey simple, transparent, and rewarding.
+                                We provide a trusted platform for discovering residential
+                                and commercial properties that match your needs,
+                                preferences, and budget.
+                            </p>
+
+                            <p>
+                                Whether you are looking to buy your dream home, sell your
+                                property, or explore valuable investment opportunities,
+                                our goal is to connect you with the right opportunities.
+                                We believe in building lasting relationships through
+                                reliability, professional service, and customer satisfaction.
+                            </p>
+
+                            <p>
+                                Our mission is to simplify every step of the real estate
+                                journey by providing a seamless experience, valuable
+                                property information, and solutions that help you make
+                                confident and informed decisions.
+                            </p>
+
+                            <h5 class="mt-4 text-secondary">
+                                Your Vision, Our Expertise, Your Perfect Property.
+                            </h5>
+
                         </div>
                     </div>
-                    <div class="col-md-12 col-lg-5 mt-5">
-                        <div class="about-img"> <img src="admin/upload/about.jpg" alt="about image"> </div>
+
+                    <!-- About Image -->
+                    <div class="col-md-12 col-lg-5 mt-0">
+                        <div class="about-img" style="margin-top: -20px;">
+                            <img src="admin/upload/estate.jpeg"
+                                style="border-radius: 10px; width: 100%; height: 500px; object-fit: cover;"
+                                alt="About Our Real Estate Company"
+                                class="img-fluid">
+                        </div>
                     </div>
+
                 </div>
-				
-				<?php } ?>
-				
+
+                <?php } ?>
+
             </div>
         </div>
-        <!--	About Our Company -->        
-        
-       <!--	Footer   start-->
-		<?php include("include/footer.php");?>
-		<!--	Footer   start-->
-        
-        <!-- Scroll to top --> 
-        <a href="#" class="bg-secondary text-white hover-text-secondary" id="scroll"><i class="fas fa-angle-up"></i></a> 
-        <!-- End Scroll To top --> 
-    </div><!-- FOR MORE PROJECTS visit: codeastro.com -->
+
+        <!-- Footer -->
+        <?php include("include/footer.php"); ?>
+
+        <!-- Scroll to Top -->
+        <a href="#" class="bg-secondary text-white hover-text-secondary" id="scroll">
+            <i class="fas fa-angle-up"></i>
+        </a>
+
+    </div>
 </div>
-<!-- Wrapper End --> 
 
-<!--	Js Link
-============================================================--> 
-<script src="js/jquery.min.js"></script> 
-<!--jQuery Layer Slider --> 
-<script src="js/greensock.js"></script> 
-<script src="js/layerslider.transitions.js"></script> 
-<script src="js/layerslider.kreaturamedia.jquery.js"></script> 
-<!--jQuery Layer Slider --> 
-<script src="js/popper.min.js"></script> 
-<script src="js/bootstrap.min.js"></script> 
-<script src="js/owl.carousel.min.js"></script> 
-<script src="js/tmpl.js"></script> 
-<script src="js/jquery.dependClass-0.1.js"></script> 
-<script src="js/draggable-0.1.js"></script> 
-<script src="js/jquery.slider.js"></script> 
-<script src="js/wow.js"></script> 
-<script src="js/jquery.cookie.js"></script> 
+<!-- JavaScript Files -->
+<script src="js/jquery.min.js"></script>
+<script src="js/greensock.js"></script>
+<script src="js/layerslider.transitions.js"></script>
+<script src="js/layerslider.kreaturamedia.jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/tmpl.js"></script>
+<script src="js/jquery.dependClass-0.1.js"></script>
+<script src="js/draggable-0.1.js"></script>
+<script src="js/jquery.slider.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/jquery.cookie.js"></script>
 <script src="js/custom.js"></script>
-</body>
 
+</body>
 </html>

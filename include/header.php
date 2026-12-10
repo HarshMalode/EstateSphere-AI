@@ -4,8 +4,8 @@
                     <div class="row">
                         <div class="col-md-8">
                             <ul class="top-contact list-text-white  d-table">
-                                <li><a href="#"><i class="fas fa-phone-alt text-success mr-1"></i>9766593472</a></li>
-                                <li><a href="#"><i class="fas fa-envelope text-success mr-1"></i>Harsh.pvt.Ltd</a></li>
+                                <li><a href="#"><i class="fas fa-phone-alt text-success mr-1"></i>964xxxxxxx</a></li>
+                                <li><a href="#"><i class="fas fa-envelope text-success mr-1"></i>HSGL.pvt.Ltd</a></li>
                             </ul>
                         </div>
                         <div class="col-md-4">
